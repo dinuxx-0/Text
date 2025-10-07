@@ -58,7 +58,7 @@ if (!fs.existsSync(SESSION_BASE_PATH)) {
 //=======================================
 //=======================================
 
-                rs
+                
 function setupMessageHandlers(socket) {
     socket.ev.on('messages.upsert', async ({ messages }) => {
         const msg = messages[0];
